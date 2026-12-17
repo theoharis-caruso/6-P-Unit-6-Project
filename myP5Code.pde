@@ -11,7 +11,17 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
+ //Body
+  ellipse(209,369,70,150);
+  ellipse(238,360,10,50);
+//Feat
+ellipse(149,370,30,80);
+ellipse(165,370,30,80);
+line(178,381,203,385);
+//Head
+ellipse(216,237,80,100);
+ellipse(164,250,100,80);
+ellipse(251,250,50,80);
 
   
 

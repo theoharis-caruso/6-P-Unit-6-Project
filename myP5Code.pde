@@ -12,24 +12,41 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
  //Body
+ fill(255, 252, 252);
   ellipse(209,369,70,150);
+  fill(26, 10, 7);
   ellipse(238,360,10,50);
 //Feat
+fill(255, 252, 252);
 ellipse(149,370,30,80);
 ellipse(165,370,30,80);
+line(155,339,166,347);
+line(150,348,163,354);
+line(140,339,149,344);
+line(137,350,145,352);
+line(181,379,203,387)
 //Head
 ellipse(216,237,100,120);
 arc(180,235,160,90,radians(90),radians(270));
+fill(26, 10, 7);
 ellipse(265,250,60,100)
-arc(177,200,60,100,radians(180),radians(100));
+arc(167,200,60,100,radians(180),radians(100));
+ellipse(93,235,15,15);
+noFill()
+arc(168,253,50,50,radians(0),radians(90));
+fill(26, 10, 7)
+ellipse(181,219,10,15);
 
 //Present
+fill(245, 45, 5);
 rect(170,60,100,100);
+fill(19, 207, 88);
 rect(205,60,35,100);
 triangle(180,43,182,55,213,60);
 triangle(238,28,246,50,223,60);
 
 //Arm
+fill(255, 252, 252);
 rect(202,160,20,160);
 rotate(-0.3)
 ellipse(140,203,15,20);
